@@ -1,0 +1,120 @@
+NOTE : Copy this in your code 
+
+
+ADDED THIS IN YOUR GLOBAL CSS
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+
+
+
+IMPORT BUTTON FROM SHADCN
+import { Button } from '../ui/button'
+import Link from 'next/link';
+
+IMPORT ICONS FROM REACT-ICONS
+import { FaArrowRightLong } from "react-icons/fa6";
+import { TiTick } from "react-icons/ti"; 
+    
+
+const Project_1 = () => {
+    return (      
+        <>
+            <section className='sm:h-screen px-[5vw] py-10 flex flex-col justify-center items-center bg-[#FFFCEF] text-[#80011f] font-futura'>
+
+                <h1 className='font-bigShoulders text-3xl sm:text-5xl font-semibold tracking-wide mb-10'>
+                    Your Trip Begins Here
+                </h1>
+
+                 <form className='tracking-wider sm:grid grid-cols-2 grid-rows-2 text-sm xl:text-base space-y-5 gap-[2vw] xl:gap-[3vw]'>
+                    <fieldset>
+                        <div>
+                            <label htmlFor="firstName" className='block text-[10px] xl:text-xs'>Enter First Name </label>
+                            <input type="text" className='border h-10 lg:h-12 max-w-lg w-[90vw] sm:w-[45vw] rounded-xl px-7 transition-all duration-500 focus:border-[#80011f] focus:ring-1 outline-none' />
+                        </div>
+
+                        <div>
+                            <label htmlFor="middleName" className='block text-[10px] mt-5 xl:text-xs'>Enter Middle Name </label>
+                            <input type="middleName" placeholder='(optional)' className='border h-10 lg:h-12 max-w-lg w-[90vw] sm:w-[45vw] rounded-xl px-7 transition-all duration-500 focus:border-[#80011f] focus:ring-1 outline-none' />
+                        </div>
+
+                        <div>
+                            <label htmlFor="lastName" className='block text-[10px] mt-5 xl:text-xs'>Enter Last Name </label>
+                            <input type="lastName" className='border h-10 lg:h-12 max-w-lg w-[90vw] sm:w-[45vw] rounded-xl px-7 transition-all duration-500 focus:border-[#80011f] focus:ring-1 outline-none' />
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <div>
+                            <label htmlFor="email" className='block text-[10px] xl:text-xs'>Enter Email </label>
+                            <input type="email" className='border h-10 lg:h-12 max-w-lg w-[90vw] sm:w-[45vw] rounded-xl px-7 transition-all duration-500 focus:border-[#80011f] focus:ring-1 outline-none' />
+                        </div>
+
+                        <div>
+                            <label htmlFor="username" className='block text-[10px] mt-5 xl:text-xs'>Enter Username </label>
+                            <input type="text" placeholder='(optional)' className='border h-10 lg:h-12 max-w-lg w-[90vw] sm:w-[45vw] rounded-xl px-7 transition-all duration-500 focus:border-[#80011f] focus:ring-1 outline-none' />
+                        </div>
+
+                        <div>
+                            <label htmlFor="phoneNumber" className='block text-[10px] mt-5 xl:text-xs'>Enter Phone Number </label>
+                            <input type="number" className='border h-10 lg:h-12 max-w-lg w-[90vw] sm:w-[45vw] rounded-xl px-7 transition-all duration-500 focus:border-[#80011f] focus:ring-1 outline-none' />
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <div>
+                            <label htmlFor="password" className='block text-[10px] xl:text-xs'>Enter Password </label>
+                            <input type="password" className='border h-10 lg:h-12 max-w-lg w-[90vw] sm:w-[45vw] rounded-xl px-7 transition-all duration-500 focus:border-[#80011f] focus:ring-1 outline-none' />
+                            <p className="text-[8px] sm:text-[10px] pt-1 tracking-wider font-medium text-right">
+                                Minimum length is 8 characters.
+                            </p>
+                        </div>
+
+                        <div>
+                            <label htmlFor="confirmPassword" className='block text-[10px] mt-5 xl:text-xs'>Confirm Your Password</label>
+                            <input type="password" className='border h-10 lg:h-12 max-w-lg w-[90vw] sm:w-[45vw] rounded-xl px-7 transition-all duration-500 focus:border-[#80011f] focus:ring-1 outline-none' />
+                        </div>
+                    </fieldset>
+
+                    <div className='py-5 '>
+                        <div className="flex space-x-2 h-10 lg:h-12 items-center px-2 ">
+                            <div className='relative h-5 w-5 flex items-center justify-center'>
+                                <input type="checkbox" className="w-full h-full border text-[#FFFCEF] peer appearance-none checked:bg-[#80011f] checked:hover:bg-[#80011f]/90 bg-transparent rounded cursor-pointer border-[#80011f]" />
+                                <TiTick className='absolute text-[#FFFCEF] opacity-0 peer-checked:opacity-100 transition pointer-events-none' size={18} />
+                            </div>
+                            <span className="text-[10px] xl:text-xs">
+                                I agree to the <a className="text-[#80011f] underline">Terms & Conditions</a>.
+                            </span>
+                        </div>
+
+                        <Button className='max-w-lg w-[90vw] sm:w-[45vw] tracking-widest rounded-xl text-base lg:text-lg xl:text-xl space-x-5 mt-1 sm:mt-12 xl:mt-13 bg-[#80011f] h-10 lg:h-12 hover:bg-[#80011f]/90 cursor-pointer font-bigShoulders'>
+                            <span>START YOUR JOURNEY</span>
+                            <FaArrowRightLong className='size-3.5 xl:size-4'/>
+                        </Button>
+                    </div>
+                </form>
+
+                <footer className="text-sm lg:text-base sm:-mt-10">
+                    <span >
+                        Already have an account ?{" "}
+                        <Link
+                        href="/login"
+                        className="font-bold font-bigShoulders tracking-wider hover:underline decoration-1 underline-offset-[1.5px] "
+                        >
+                            Login
+                        </Link>
+                    </span>
+                </footer>
+
+            </section>
+        </>
+    )
+}
+export default Project_1
