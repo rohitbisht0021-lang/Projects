@@ -1,7 +1,7 @@
 NOTE : Copy this in your code 
 
 
-ADDED THIS IN YOUR GLOBAL CSS
+-->  ADDED THIS IN YOUR GLOBAL CSS
 input[type="number"]::-webkit-inner-spin-button,
 input[type="number"]::-webkit-outer-spin-button {
   -webkit-appearance: none;
@@ -15,11 +15,11 @@ input[type="number"] {
 
 
 
-IMPORT BUTTON FROM SHADCN
+-->  IMPORT BUTTON FROM SHADCN
 import { Button } from '../ui/button'
 import Link from 'next/link';
 
-IMPORT ICONS FROM REACT-ICONS
+-->  IMPORT ICONS FROM REACT-ICONS
 import { FaArrowRightLong } from "react-icons/fa6";
 import { TiTick } from "react-icons/ti"; 
     
